@@ -1,24 +1,12 @@
 {
-  "name": "kallan-and-police",
-  "version": "0.1.0",
-  "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.1.1",
-    "react": "19.2.3",
-    "react-dom": "19.2.3"
-  },
-  "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.1.1",
-    "typescript": "^5"
-  }
+    "name": "kallan-and-police-monorepo",
+    "version": "1.0.0",
+    "scripts": {
+        "server": "cd server && node index.js",
+        "client": "cd client && npm run start",
+        "dev": "npx concurrently \"npm run server\" \"npm run client\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.0"
+    }
 }
